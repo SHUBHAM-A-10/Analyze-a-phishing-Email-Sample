@@ -1,0 +1,7 @@
+timestamp_utc,source,event
+2026-12-13T09:11:48Z,Email sample timestamp,Synthetic phishing message created in lab artifact
+2026-12-13T09:12:10Z,Email gateway,Message delivered to employee1
+2026-12-13T09:12:14Z,Email gateway,Message delivered to employee2
+2026-12-13T09:12:19Z,Email gateway,Message blocked for employee3
+2026-12-13T09:18:42Z,Web proxy,Simulated URL visit by employee1
+2026-12-13T09:19:03Z,Web proxy,Simulated credential-submission event by employee1
