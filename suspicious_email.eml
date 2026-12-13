@@ -1,0 +1,33 @@
+Return-Path: <bounce@mailer-notice.example>
+Received: from relay.mailer-notice.example (relay.mailer-notice.example [203.0.113.45])
+        by mx.northstar.example with ESMTP id LAB20261213
+        for <employee1@northstar.example>;
+        Sun, 13 Dec 2026 09:12:00 +0000
+Date: Sun, 13 Dec 2026 09:11:48 +0000
+From: "Northstar IT Support" <it-support@northstar.example>
+To: employee1@northstar.example
+Reply-To: "Account Help" <account-help@northstar-verify.example>
+Subject: ACTION REQUIRED: Mailbox access verification
+Message-ID: <lab-phish-20261213-001@mailer-notice.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Authentication-Results: mx.northstar.example;
+    spf=fail smtp.mailfrom=mailer-notice.example;
+    dkim=none;
+    dmarc=fail header.from=northstar.example
+X-Lab-Notice: SYNTHETIC TRAINING ARTIFACT - NOT A REAL EMAIL
+
+<html>
+<body>
+<p>Dear User,</p>
+<p><strong>ACTION REQUIRED:</strong> Your mailbox access will be suspended
+if verification is not completed within 30 minutes.</p>
+<p>To keep your account active, use the link below:</p>
+<p><a href="http://northstar-account-check.example/verify">Verify Mailbox</a></p>
+<p>Thank you,<br>Northstar IT Support</p>
+</body>
+</html>
+
+NOTE: This is a synthetic training email. The .example domains and
+203.0.113.45 documentation address are reserved placeholders. Do not
+send, reply to, or interact with this artifact.
