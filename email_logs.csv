@@ -1,0 +1,4 @@
+timestamp_utc,sender,recipient,subject,action,message_id
+2026-12-13T09:12:10Z,it-support@northstar.example,employee1@northstar.example,ACTION REQUIRED: Mailbox access verification,delivered,lab-phish-20261213-001
+2026-12-13T09:12:14Z,it-support@northstar.example,employee2@northstar.example,ACTION REQUIRED: Mailbox access verification,delivered,lab-phish-20261213-001
+2026-12-13T09:12:19Z,it-support@northstar.example,employee3@northstar.example,ACTION REQUIRED: Mailbox access verification,blocked,lab-phish-20261213-001
